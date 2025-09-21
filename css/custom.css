@@ -1,0 +1,127 @@
+
+/** ADD YOUR AWESOME CODES HERE **//* Buttons */
+.btn-new {
+  border: 1px solid #ccc;
+  padding: 8px 20px;
+  margin: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-new.active, .btn-new:hover {
+  background-color: #f7b731; /* Orange highlight */
+  color: white;
+}
+
+/* Skill box */
+.skill-box {
+  margin: 20px 0;
+  padding: 20px;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.skill-box i {
+  color: #000000; /* Pure black */
+  margin-bottom: 10px;
+}
+
+
+.skill-box p {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Hover effect */
+.skill-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.project-card {
+  border-radius: 15px;
+  overflow: hidden;
+  background: #3a3a3a; /* lighter than #2d2d2d */
+  color: #fff;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+  text-align: center;
+  padding: 20px;
+}
+
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.35);
+}
+
+/* Images inside cards */
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* Title */
+.project-info h3 {
+  color: #ffcc00; /* highlight yellow */
+  margin-bottom: 10px;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+/* Description */
+.project-info p {
+  color: #e0e0e0;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+/* GitHub Icon */
+.project-info a {
+  display: inline-block;
+  color: #fff;
+  background: #444;
+  padding: 10px 14px;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.project-info a:hover {
+  background: #ffcc00; /* match title highlight */
+  color: #000;
+  transform: scale(1.1);
+}
+
+/* Lighter Medium-Dark Accent Variations */
+.project-card:nth-child(1) { background: #3b82f6; } /* lighter blue */
+.project-card:nth-child(2) { background: #8b5cf6; } /* lighter purple */
+.project-card:nth-child(3) { background: #ef4444; } /* lighter red */
+
+.btn-new.from-middle.animated {
+  color: black;        /* text is hidden initially */
+  position: relative;
+}
+
+.btn-new.from-middle.animated::before {
+  content: attr(data-text);  /* sometimes used to animate text */
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: blue;               /* visible on hover */
+  transform: scaleX(0);
+  transition: transform 0.3s;
+}
+
+.btn-new.from-middle.animated:hover::before {
+  transform: scaleX(1);      /* reveals text on hover */
+}
+
+.section {
+    padding: 50px 0; /* adjust value as needed */
+}
